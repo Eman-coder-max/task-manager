@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Task Manager & Notes</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <div class="container">
+
+    <header>
+      <h1>Task Manager / Notes</h1>
+
+      <div class="mode-switch">
+        <button id="notesBtn" class="active">Notes</button>
+        <button id="tasksBtn">Tasks</button>
+      </div>
+
+      <button id="seedBtn" class="seed">Seed Sample</button>
+    </header>
+
+    <section class="main">
+
+      <!-- Create Form -->
+      <div class="create-box">
+        <select id="typeSelect">
+          <option value="note">Note</option>
+          <option value="task">Task</option>
+        </select>
+
+        <input id="titleInput" type="text" placeholder="Title..." />
+        <textarea id="bodyInput" placeholder="Write something..."></textarea>
+
+        <button id="addBtn">Add</button>
+      </div>
+
+      <!-- Right side -->
+      <div class="list-area">
+
+        <div class="search-box">
+          <input id="searchInput" type="text" placeholder="Search..." />
+          <button id="exportBtn">Export</button>
+        </div>
+
+        <div id="itemsContainer" class="items"></div>
+
+      </div>
+    </section>
+
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
